@@ -1,25 +1,21 @@
-## Hi there 👋
+Hi, I'm Abhishek Sareen 👋
 
+I'm an aspiring Web Designer and Digital Marketer.
 
-# 🎬 AbhiStudio AI Editing
+💻 My Skills
 
-AI-based photo & video editing project.
+- HTML, CSS & Bootstrap
+- Responsive Website Design
+- Search Engine Optimization (SEO)
+- Meta Ads & Google Ads
+- Keyword Research
+- Canva & Poster Design
+- Graphic Design
+- Adobe Photoshop
 
-## 🔥 Features
-- Prompt-based image generation
-- Cinematic couple poses
-- Emotional scenes
-- Instagram DP style images
-- Realistic face preservation
+🎯 My Interests
 
-## 🛠 Tools Used
-- AI Prompt Engineering
-- Image Generation Models
-- Video Scene Prompting
-
-## 🚀 Goal
-To create realistic and creative AI-generated visuals using powerful prompts.
-
----
-
-Made with ❤️ by Abhishek
+- Building responsive websites
+- Digital Marketing
+- Creative Designing
+- Learning new technologies
